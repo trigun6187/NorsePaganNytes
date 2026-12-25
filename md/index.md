@@ -32,6 +32,7 @@ Odin and his brothers kill the giant Ymir and make the world from his body. The 
 6. Follow the [Eight-Week Reading Plan](reading-plan.html).
 7. Use [Practice](practice.html) to set up a simple hearth shrine.
 8. Check [Translations](translations.html) when you want to compare wording.
+9. Use [Pronunciation](pronunciation.html) when a name looks impossible.
 
 ## If you only read one poem
 

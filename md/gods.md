@@ -1,6 +1,6 @@
 # The Gods and Other Powers
 
-The Eddas do not give a neat list of gods with job descriptions. They give stories. A god is known by what they do, who they marry, who they fight, and what they want. Treat the summaries below as a doorway, not a final definition.
+The Eddas do not give a neat list of gods with job descriptions. They give stories. A god is known by what they do, who they marry, who they fight, and what they want. Treat the summaries below as a doorway, not a final definition. For how to say the names, see [Pronunciation](pronunciation.html).
 
 ## The two god families
 

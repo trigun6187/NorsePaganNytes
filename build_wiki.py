@@ -29,6 +29,7 @@ PAGES = [
     ("reading-plan", "Reading Plan"),
     ("practice", "Practice"),
     ("translations", "Translations"),
+    ("pronunciation", "Pronunciation"),
     ("glossary", "Glossary"),
 ]
 

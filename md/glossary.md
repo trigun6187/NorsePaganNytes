@@ -1,5 +1,7 @@
 # Glossary
 
+For a plain-English pronunciation guide, see [Pronunciation](pronunciation.html).
+
 **Æsir**: The main family of gods, associated with Asgard. Includes Odin, Frigg, Thor, Tyr, Baldr, and Heimdall.
 
 **Álfar (elves)**: A category of beings in the poems. Their exact nature is debated; they are associated with Alfheim and sometimes with ancestral or land spirits.
