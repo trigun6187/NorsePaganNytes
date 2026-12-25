@@ -56,13 +56,13 @@ TEMPLATE = """<!doctype html>
 {nav}
         </ul>
       </nav>
-      <p class="sidebar-note">Built from the four Edda editions in the parent folder and The Longship.</p>
+      <p class="sidebar-note">Built from the four Edda editions linked on the Translations page and The Longship.</p>
     </aside>
     <main class="content">
 {contents}
       <footer class="page-footer">
         <div class="pager">{pager}</div>
-        <p class="footer-note">Local study wiki. Text sources: Bellows 1923, Thorpe 1866, Bray 1908, Pettit 2023, and The Longship.</p>
+        <p class="footer-note">Study wiki. Text sources: Bellows 1923, Thorpe 1866, Bray 1908, Pettit 2023, and The Longship.</p>
       </footer>
     </main>
   </div>
