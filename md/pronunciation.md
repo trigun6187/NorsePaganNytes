@@ -28,9 +28,13 @@ Old Norse had long vowels, rolled r sounds, and sounds English does not share. D
 ## Gods and beings
 
 - *Æsir* = **AY-seer**
+- *Álfar* = **AHL-var**
+- *Ásatrú* = **AH-sah-troo**
 - *Vanir* = **VAH-neer**
+- *Dvergar* = **DVER-gar**
 - *Odin* = **OH-din**
 - *Frigg* = **FRIG** (hard g)
+- *Fólkvangr* = **FOHLK-vangr**
 - *Thor* = **THOR** (th as in *thorn*)
 - *Tyr* = **TEER**
 - *Baldr* = **BAL-der**
@@ -109,6 +113,8 @@ Old Norse had long vowels, rolled r sounds, and sounds English does not share. D
 - *Lóður* = **LOH-thur**
 - *Mjölnir* = **MYOL-neer**
 - *Gjallarhorn* = **GYAH-lar-horn**
+- *Ginnungagap* = **GIN-oon-gah-gap**
+- *Fimbulwinter* = **FIM-bool-win-ter**
 - *Sleipnir* = **SLAYP-neer**
 - *Huginn* = **HOO-gin**
 - *Muninn* = **MOO-nin**
@@ -122,6 +128,7 @@ Old Norse had long vowels, rolled r sounds, and sounds English does not share. D
 - *wyrd* = **WEERD**
 - *orlæg* = **OR-lay**
 - *hörg* = **HURG**
+- *Urðarbrunnr* = **OOR-thar-broon**
 
 ## How to practice
 

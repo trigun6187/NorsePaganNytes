@@ -107,3 +107,65 @@ For a plain-English pronunciation guide, see [Pronunciation](pronunciation.html)
 **Ymir**: The first giant, whose body becomes the world.
 
 Return to [Start Here](index.html) or [Heathenry Basics](heathenry.html).
+
+## More names from the poems and worlds
+
+**Ask and Embla**: The first two humans. Three gods find them and give them soul, sense, heat, and color.
+
+**Auðumbla**: The primeval cow. In Snorri's account she licks Buri free from the salt and ice.
+
+**Bragi**: God of poetry and eloquence. He is married to Idunn.
+
+**Buri**: The first god, licked free from the ice by Auðumbla. He is the grandfather of Odin.
+
+**Draupnir**: Odin's gold ring. Every ninth night it drips eight rings of equal weight.
+
+**Garm**: The dog at Gnipahellir. He howls before Ragnarök and fights Tyr.
+
+**Gjallarhorn**: Heimdall's horn. It is sounded at Ragnarök.
+
+**Gullveig**: The mysterious woman burned three times in Odin's hall. The event leads to the first war. She is later called Heiðr.
+
+**Gungnir**: Odin's spear.
+
+**Heiðr**: The name given to Gullveig after her burning. A seeress and witch.
+
+**Hönir**: The god who gives sense to Ask and Embla. He goes to the Vanir as a hostage with Mímir.
+
+**Huginn**: One of Odin's two ravens. The name means "thought."
+
+**Idunn**: The goddess who keeps the apples of youth. Wife of Bragi.
+
+**Ithavoll**: The plain where the gods meet in council and where the survivors meet after Ragnarök.
+
+**Jormungandr**: The world serpent. One of Loki's children, he encircles Midgard and dies by Thor's hand at Ragnarök.
+
+**Lóður**: The god who gives heat and color to Ask and Embla. Some scholars identify him with Loki.
+
+**Mímir**: The wise being whose well holds Odin's eye. Odin drinks from the well and Mímir keeps the eye as a pledge.
+
+**Muninn**: One of Odin's two ravens. The name means "memory."
+
+**Nidhogg**: The dragon that gnaws at Yggdrasil's roots. He appears in Völuspá after the renewal.
+
+**Skuld**: One of the three Norns. Her name is connected to debt and what is owed.
+
+**Ull**: The god of archery, skiing, and the shield. He is the son of Sif and stepson of Thor.
+
+**Urd**: One of the three Norns. Her well is the well of fate.
+
+**Verdandi**: One of the three Norns. Her name is connected to "becoming."
+
+**Asgard**: The home of the Æsir.
+
+**Vanaheim**: The home of the Vanir.
+
+**Jotunheim**: The home of the giants.
+
+**Alfheim**: The home of the elves. Freyr is given rule over it.
+
+**Svartalfheim**: The home of the dark elves or dwarfs, depending on the source.
+
+**Muspelheim**: The fire realm in the south, ruled by Surtr.
+
+**Helheim**: The realm of Hel, the dead, and the grave.
