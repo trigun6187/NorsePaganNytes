@@ -292,13 +292,14 @@ h2 {
   letter-spacing: -.005em;
 }
 h2::before {
-  content: "◆";
+  content: "";
   display: inline-block;
+  width: .42em;
+  height: .42em;
   margin-right: .62em;
-  color: var(--gold);
-  font-size: .42em;
+  background: var(--gold);
+  transform: rotate(45deg);
   vertical-align: .28em;
-  letter-spacing: 0;
 }
 h3 {
   color: var(--gold-light);
