@@ -81,7 +81,7 @@ Old Norse had long vowels, rolled r sounds, and sounds English does not share. D
 - *Vafþrúðnismál* = **VAV-thruth-nis-mahl**
 - *Grímnismál* = **GREEM-nis-mahl**
 - *Lokasenna* = **LOH-kah-sen-nah**
-- *Þrymskviða* = **THRIM-skvith-ah**
+- *Þrymskviða* = **THRIM-svith-ah**. The stricter form is **THRIM-skvith-ah**; drop the k if it trips you. Or just call it "The Thrym poem."
 - *Baldrs draumar* = **BAL-ders DROW-mar**
 - *Rígsþula* = **RIGS-thoo-lah**
 - *Hyndluljóð* = **HIN-dloo-lyoth**
@@ -130,7 +130,7 @@ Old Norse had long vowels, rolled r sounds, and sounds English does not share. D
 3. Read one stanza in Bellows aloud and say every name you meet.
 4. Do not pause to look up every name in a first read. Finish the stanza, then go back.
 
-If a respelling still looks hard, say it in fewer syllables. English speakers often add extra vowels to Old Norse names; you do not need to. For example, *Þrymskviða* is **THRIM-skvith-ah**, not "Thrym-skiv-ee-da."
+If a respelling still looks hard, say it in fewer syllables. English speakers often add extra vowels to Old Norse names; you do not need to. For example, *Þrymskviða* is **THRIM-svith-ah** in this guide. The stricter form has a k sound: **THRIM-skvith-ah**. Do not say "Thrym-skiv-ee-da."
 
 If you want to hear a name, search Wiktionary for the Old Norse spelling and listen to the Icelandic or reconstructed pronunciation. Icelandic is not the same as Old Norse, but it is closer than ordinary English.
 
