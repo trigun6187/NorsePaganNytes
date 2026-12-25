@@ -38,13 +38,13 @@ TEMPLATE = """<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#080a09">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#eef1f2">
   <meta name="description" content="A study wiki for Norse Heathenry, built from the Eddas and The Longship.">
   <title>{title} · Norse Paganism Wiki</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080a09'/%3E%3Cpath d='M32 8 56 32 32 56 8 32Z' fill='none' stroke='%23d4af37' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23d4af37'/%3E%3C/svg%3E">
-  <link rel="preload" href="assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23eef1f2'/%3E%3Cpath d='M32 10 54 32 32 54 10 32Z' fill='none' stroke='%232b5d7a' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%232b5d7a'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/eb-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/wiki.css">
 </head>
 <body>
