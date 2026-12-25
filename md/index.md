@@ -27,13 +27,15 @@ Odin and his brothers kill the giant Ymir and make the world from his body. The 
 1. Read [Heathenry Basics](heathenry.html).
 2. Read [The Gods and Other Powers](gods.html) and [Cosmology](cosmology.html).
 3. Use [The Edda Guide](edda-guide.html) to choose your first poems.
-4. Read [Hávamál](havamal.html) a few stanzas at a time.
-5. Use [Practice](practice.html) to set up a simple hearth shrine.
-6. Check [Translations](translations.html) when you want to compare wording.
+4. Read [Völuspá Deep Dive](voluspa.html) for the full poem.
+5. Read [Hávamál](havamal.html) a few stanzas at a time.
+6. Follow the [Eight-Week Reading Plan](reading-plan.html).
+7. Use [Practice](practice.html) to set up a simple hearth shrine.
+8. Check [Translations](translations.html) when you want to compare wording.
 
 ## If you only read one poem
 
-Read **Völuspá**. It is the shortest way to see the whole world of the Eddas: creation, the gods, the war, Baldr, Ragnarök, and rebirth. Use the Bellows edition first, then read the same poem in Pettit when you want a modern translation.
+Read **Völuspá**. It is the shortest way to see the whole world of the Eddas: creation, the gods, the war, Baldr, Ragnarök, and rebirth. Use the Bellows edition first, then read the same poem in Pettit when you want a modern translation. The [Völuspá Deep Dive](voluspa.html) breaks it into ten blocks and quotes the lines worth marking.
 
 ## What this wiki is built from
 

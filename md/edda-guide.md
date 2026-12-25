@@ -21,7 +21,7 @@ Then read the Sigurd cycle from Grípisspá through Hamðismál.
 
 ## Mythological poems
 
-**Völuspá (The Seeress's Prophecy)** — A seeress recounts the creation of the world, the first war between the Æsir and Vanir, the death of Baldr, Ragnarök, and the new world that rises after it. This is the single most important poem for the Norse worldview.
+**Völuspá (The Seeress's Prophecy)** — A seeress recounts the creation of the world, the first war between the Æsir and Vanir, the death of Baldr, Ragnarök, and the new world that rises after it. This is the single most important poem for the Norse worldview. See the full [Völuspá Deep Dive](voluspa.html).
 
 **Hávamál (The Sayings of the High One)** — Odin's practical wisdom: hospitality, caution, moderation, friendship, reputation, love, and the runes. It mixes proverbs, stories, and spells. See the separate [Hávamál study](havamal.html).
 

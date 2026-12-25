@@ -50,6 +50,27 @@ The Longship gives a fuller format. A beginner-friendly version:
 
 Different Heathens use different formats. Some call on a gatekeeper deity such as Heimdall or a goddess such as Freyja; some do not. Some groups use formal blót; some keep it informal. The core is reciprocity: give, thank, maintain the relationship.
 
+## A short spoken script
+
+You do not need special words, but having a simple script helps when you feel awkward. This one is short enough to remember:
+
+1. Light the candle.
+2. Say: "I light this flame for the gods, the ancestors, and the wights of this house."
+3. Name who you are addressing: "Odin," "Thor," "my ancestors," or "the wights of this land."
+4. Say what you are giving: "I give this water and these oats."
+5. Ask plainly, or give thanks plainly: "Help me keep my word this week," or "Thank you for the work that paid the bills."
+6. Close: "I give this in frith. Take what is yours."
+
+Do not use the script as a magic formula. The words are a way to keep your attention on the relationship. Change the words when they stop being true.
+
+## How to make a request
+
+Keep the request specific and modest. "Give me courage for this conversation" is better than "make everything work out." "Help me be a good host" is better than "make my party successful." Asking for something does not guarantee it. The offering is not a payment and the relationship is not a vending machine.
+
+## What to do when nothing happens
+
+Most offerings do not produce a clear sign. That is normal. Look for slower evidence: a change in your attention, a habit you keep, a relationship that becomes more stable, or a decision you make differently. If you feel nothing, keep the practice simple and continue. Heathen practice is usually a long relationship, not a series of dramatic experiences.
+
 ## Dispose of the offering
 
 Offerings are not left to rot on the shrine. Remove them after the ritual. You can put them in the trash, the sink, or outside in a safe place. Do not leave food or drink where pets or children can reach it. If you leave food outside, make sure it will not harm wildlife. Salt can damage soil and plants, so the sink or trash is often the better choice.

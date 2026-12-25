@@ -16,6 +16,18 @@ Bellows divides Hávamál into distinct layers:
 
 The layers do not always agree. Read the first section as the core ethical teaching, then read the rest as story, lore, and magic.
 
+## Stanza map for the first 80
+
+- **1–5:** Arriving at a hall, checking your surroundings, and the duty of the host.
+- **6–10:** Self-control, reputation, and wisdom as a burden rather than a boast.
+- **11–20:** Drinking, moderation, and the danger of losing your mind at the table.
+- **21–30:** Appetite, mockery, and the difference between knowing yourself and thinking you know.
+- **31–40:** Guest manners, knowing when to leave, and the value of a home, even a small one.
+- **41–50:** Friendship, gifts, trust, and the difference between a friend and a false friend.
+- **51–60:** False friends, small gifts, wisdom, and the value of early rising.
+- **61–70:** Moderation, death, and the plain fact that life is better than being a corpse.
+- **71–80:** Living with loss, the value of a son, reputation, runes, and the turn toward love.
+
 ## The ethics in the first section
 
 Hávamál is built around a simple question: How do you live well when life is short, people are unreliable, and death is certain?
@@ -74,6 +86,18 @@ The middle of the poem turns to love and women. It is some of the most difficult
 ## The mead of poetry and the runes
 
 The later sections move from social wisdom to myth and magic. Odin wins the mead of poetry, the drink that gives the poet inspiration. He hangs on Yggdrasil for nine nights, wounded by a spear, sacrificed to himself, to learn the runes. The rune passage is not a beginner's manual for casting runes. It is a myth about the price of knowledge: insight costs pain, sacrifice, and a willingness to go beyond the safe world.
+
+The central stanza is:
+
+> I ween that I hung   |   on the windy tree,  
+> Hung there for nights full nine;  
+> With the spear I was wounded,   |   and offered I was  
+> To Othin, myself to myself,  
+> On the tree that none   |   may ever know  
+> What root beneath it runs.  
+> — Bellows, Hávamál 139
+
+The next stanza says that no one gave him bread or a horn, that he looked below, and that he took up the runes crying out before he fell back. This is an initiation, not a recipe. The poem is describing how Odin paid for the knowledge that the rest of the poem only partly reveals.
 
 At the very end, the poem lists charms for healing, protection, love, and battle. These are practical spells. They show that the same wisdom tradition that gives moral advice also includes magical practice.
 

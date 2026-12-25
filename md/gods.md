@@ -10,6 +10,25 @@ The Eddas do not give a neat list of gods with job descriptions. They give stori
 
 The Jötnar are often called giants. They are not demons or a simple "evil" race. They are older powers of wild nature, wisdom, and wealth. Gods marry them, learn from them, and fight them.
 
+## Family map
+
+- **Odin and Frigg** are the parents of Baldr and Hod.
+- **Thor** is the son of Odin and Jörð, the earth. Sif is his wife.
+- **Njord** is the father of Freyr and Freyja. Freyr and Freyja are brother and sister.
+- **Skadi** marries Njord after her father's death. They separate because neither will live where the other belongs.
+- **Loki** is Odin's blood brother. With the giantess Angrboða he fathers Fenrir, Jörmungandr, and Hel.
+
+## The deaths at Ragnarök
+
+- **Odin** is swallowed by Fenrir. Vidar kills the wolf and avenges him.
+- **Thor** kills Jörmungandr and dies from the serpent's venom.
+- **Freyr** falls to Surtr because he no longer has his sword.
+- **Heimdall** and **Loki** kill each other.
+- **Tyr** and **Garm** kill each other.
+- **Surtr** burns the world.
+
+Some of these details come from Snorri's Gylfaginning rather than from the older poems. Read the poems first, then use Snorri to fill in the gaps.
+
 ## The main gods
 
 **Odin** is the many-named god of wisdom, war, poetry, and the dead. He sacrifices his eye for insight and hangs on Yggdrasil to learn the runes. His ravens are Huginn and Muninn, Thought and Memory. His wolves are Geri and Freki. His horse is Sleipnir, the eight-legged horse. He gathers the slain in Valhalla for Ragnarök. He is a guide, a schemer, and a god who will do almost anything for knowledge.
