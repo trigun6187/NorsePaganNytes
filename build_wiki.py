@@ -38,22 +38,32 @@ TEMPLATE = """<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A local beginner's study wiki for Norse Heathenry, built from the Eddas and The Longship.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#080a09">
+  <meta name="description" content="A study wiki for Norse Heathenry, built from the Eddas and The Longship.">
   <title>{title} · Norse Paganism Wiki</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080a09'/%3E%3Cpath d='M32 8 56 32 32 56 8 32Z' fill='none' stroke='%23d4af37' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23d4af37'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/wiki.css">
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="index.html">Norse Paganism</a>
-    <div class="search-wrap">
-      <label class="sr-only" for="search">Search the wiki</label>
-      <input id="search" type="search" placeholder="Search the wiki..." autocomplete="off">
-      <div id="results" class="results" hidden></div>
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-kicker">The Study Wiki</span>
+        <span class="brand-name">Norse Paganism</span>
+      </a>
+      <div class="search-wrap">
+        <label class="sr-only" for="search">Search the wiki</label>
+        <input id="search" type="search" placeholder="Search the wiki..." autocomplete="off">
+        <div id="results" class="results" hidden></div>
+      </div>
     </div>
   </header>
   <div class="layout">
     <aside class="sidebar">
-      <p class="sidebar-label">Study Wiki</p>
+      <p class="sidebar-label">Contents</p>
       <nav aria-label="Wiki pages">
         <ul>
 {nav}
@@ -122,7 +132,7 @@ def build() -> None:
         source = (MD / f"{slug}.md").read_text(encoding="utf-8")
         md.convert(source)
         toc = md.toc
-        if source.count("\n## ") >= 4 and toc:
+        if slug != "index" and source.count("\n## ") >= 4 and toc:
             body = f'<details class="toc"><summary>On this page</summary>{toc}</details>\n' + body
 
         pager = []
