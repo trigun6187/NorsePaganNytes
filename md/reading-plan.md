@@ -1,6 +1,6 @@
 # Eight-Week Reading Plan
 
-This plan takes you from the overview pages into the poems themselves. Read [Beginner Notes](beginner-notes.html) first for the worldview and first practice. The plan assumes you are using Bellows for the main read and Pettit for a modern check. Stanza numbers follow Bellows; other editions may divide a few stanzas differently.
+This plan takes you from the overview pages into the poems themselves. Read [Beginner Notes](beginner-notes.html) first for the worldview and first practice. The plan assumes you are using Bellows for the main read and Pettit for a modern check. Stanza numbers follow Bellows; other editions may divide a few stanzas differently. If Bellows feels stiff, use Jackson Crawford's *The Poetic Edda* as your easy modern read instead, then compare a passage in Pettit. Crawford leaves out *Atlamal*, which is not in this plan.
 
 ## How each week works
 

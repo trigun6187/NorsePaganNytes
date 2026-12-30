@@ -21,6 +21,6 @@ Read **Völuspá**. It is the shortest way to see the whole world of the Eddas: 
 
 ## What this wiki is built from
 
-The study pages draw on four free Edda editions, The Longship's beginner guide, and Ocean Keltoi's *Resurrecting Heathenry* (2026). The [Translations](translations.html) page lists the editions, links, and rights. The book notes are a summary for study, not a substitute for the book.
+The study pages draw on four free Edda editions, Jackson Crawford's modern translation, The Longship's beginner guide, and Ocean Keltoi's *Resurrecting Heathenry* (2026). The [Translations](translations.html) page lists the editions, links, and rights. The book notes are a summary for study, not a substitute for the book.
 
 Use the sidebar to move between pages. The search box searches every page in this wiki.
