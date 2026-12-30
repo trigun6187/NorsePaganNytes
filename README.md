@@ -1,6 +1,6 @@
 # Norse Paganism Study Wiki
 
-A beginner's study wiki for Norse Heathenry, built from four free Edda editions and The Longship.
+A beginner's study wiki for Norse Heathenry, built from four free Edda editions, The Longship, and Ocean Keltoi's *Resurrecting Heathenry*.
 
 Live site: https://trigun6187.github.io/NorsePaganNytes/
 
@@ -24,3 +24,4 @@ uv run --with markdown python build_wiki.py
 - Pettit, *The Poetic Edda: A Dual-Language Edition* (2023): https://doi.org/10.11647/OBP.0308
 - Bray, *The Elder or Poetic Edda* (1908): https://archive.org/details/elderorpoeticedd01brayuoft
 - The Longship: https://thelongship.net/
+- Ocean Keltoi, *Resurrecting Heathenry* (Llewellyn, 2026): summary notes only, not the full book.

@@ -41,19 +41,9 @@ Most Heathen practice is built around three relationships:
 
 Not every Heathen works with all three in the same way, but this is the common foundation. The hearth cult is the home practice that keeps these relationships alive.
 
-## What the Havamal teaches
+## Go deeper
 
-The Havamal is not a rulebook. It is a collection of wise sayings attributed to Odin. Its core values are easy to state:
-
-- Be a good guest and a generous host.
-- Do not boast. Watch, listen, and keep your counsel.
-- Keep your friendships and repay them.
-- Do not trust too easily, but do not live without trust.
-- Use your words carefully. Speech creates bonds and enemies.
-- Be brave in the face of death, because death is certain.
-- Wealth is unreliable. Reputation and good deeds endure.
-
-These are not abstract ideals. They are practical rules for living in a small, dangerous, honor-conscious society.
+The [Hávamál](havamal.html) page covers the poem's ethics, hospitality, friendship, and view of reputation in detail. Use [The Gods and Other Powers](gods.html) for the myths and family map.
 
 ## Branches and differences
 
@@ -81,7 +71,7 @@ It is also not a religion of perfect beings. The gods fight, scheme, marry giant
 
 ## Start small
 
-A good beginning is a small shrine, a candle, a bowl, and a simple offering of water, salt, or grain. Do it regularly. Read the poems. Keep your word. That is more important than buying the right objects.
+A good beginning is a small shrine, a candle, a bowl, and a simple offering of water, salt, or grain. Do it regularly. Read the poems. Keep your word. That is more important than buying the right objects. See [Practice](practice.html) for the full setup and [Beginner Notes](beginner-notes.html) for the book's starting steps.
 
 Next: [The Gods and Other Powers](gods.html) · [Practice](practice.html)
 

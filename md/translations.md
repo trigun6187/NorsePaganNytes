@@ -1,6 +1,6 @@
 # Translations and Source Guide
 
-You have four translations, plus The Longship's beginner guide. They are different tools, not rival versions of one book.
+You have four translations of the Eddas and two modern guides. They are different tools, not rival versions of one book.
 
 ## The four editions
 
@@ -24,10 +24,17 @@ Edward Pettit, *The Poetic Edda: A Dual-Language Edition* (Open Book Publishers,
 
 Olive Bray, *The Elder or Poetic Edda, Part I: The Mythological Poems* (Viking Club, 1908). Public domain scan. This is the older translation Bellows praises in his introduction. It covers the mythological poems, not the heroic cycle, and includes W. G. Collingwood's illustrations. The scan's OCR is imperfect, so use it for atmosphere and comparison, not exact wording.
 
+## Modern guides
+
 **The Longship**  
 [Open the website](https://thelongship.net/)
 
-A free beginner guide to modern Heathenry. It is not a translation of the Eddas. It is the clearest short guide to hearth cult, offerings, frith, honor, luck, wyrd, and the gifting cycle.
+A free beginner guide to modern Heathenry. It covers hearth cult, offerings, frith, honor, luck, wyrd, and the gifting cycle.
+
+**Ocean Keltoi, *Resurrecting Heathenry***  
+Llewellyn Publications, 2026. ISBN 9780738775777.
+
+A new guide to Heathen theology, sources, and practice. It covers polytheism, ancestor and land-spirit practice, prayer, altars, offerings, divination, the soul, and the afterlife. The book is copyrighted. The [Beginner Notes](beginner-notes.html) page is a summary for study, not a substitute for the book. Borrow or buy the book if you want the full text.
 
 ## Which one should you read?
 
@@ -36,6 +43,7 @@ A free beginner guide to modern Heathenry. It is not a translation of the Eddas.
 - Use **Thorpe** for Gylfaginning and older readings.
 - Use **Bray** for the older mythological translations and illustrations.
 - Use **The Longship** for practice.
+- Use **Resurrecting Heathenry** for the wider worldview and the questions a new Heathen usually asks.
 
 ## How to compare a poem
 
@@ -49,8 +57,8 @@ Do not look for one "literal" translation. All translation is interpretation. Th
 
 ## What this wiki uses
 
-The study pages are compiled from all four Edda editions and The Longship. The Edda guide follows Pettit's 36-text table of contents and uses Bellows for the older English poem names. The cosmology page uses Bellows's Völuspá, Vafþrúðnismál, and Grímnismál together with Thorpe's Gylfaginning. The practice page is based on The Longship, not on the medieval poems.
+The study pages are compiled from all four Edda editions, The Longship, and *Resurrecting Heathenry*. The Edda guide follows Pettit's 36-text table of contents and uses Bellows for the older English poem names. The cosmology page uses Bellows's Völuspá, Vafþrúðnismál, and Grímnismál together with Thorpe's Gylfaginning. The practice page is based on The Longship, not on the medieval poems. The book notes page summarizes Ocean Keltoi's book.
 
 ## License note
 
-Bellows, Thorpe, and Bray are public domain in the United States. Pettit is CC BY-NC 4.0. The Longship is a free website. Do not sell this wiki or the included editions as your own work. For personal study, all of it is free to read.
+Bellows, Thorpe, and Bray are public domain in the United States. Pettit is CC BY-NC 4.0. The Longship is a free website. *Resurrecting Heathenry* is copyright 2026 by Ocean Keltoi and Llewellyn Worldwide. The notes on this wiki are a summary, not a copy of the book. Do not sell this wiki or the included editions as your own work. For personal study, the Edda editions are free to read.

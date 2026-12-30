@@ -60,6 +60,15 @@ Old Norse had long vowels, rolled r sounds, and sounds English does not share. D
 - *Nidhogg* = **NEED-hog**
 - *Hel* = **HEL**
 - *Garm* = **GARM**
+- *Eir* = **AIR**
+- *Ran* = **RAHN**
+- *Ægir* = **AY-gir**
+- *Nerthus* = **NAIR-thus**
+- *Nott* = **NOHT**
+- *Dag* = **DAHG**
+- *Sigyn* = **SEE-gin**
+- *Vali* = **VAH-lee**
+- *Vidar* = **VEE-dar**
 
 ## Worlds and places
 
@@ -129,6 +138,15 @@ Old Norse had long vowels, rolled r sounds, and sounds English does not share. D
 - *orlæg* = **OR-lay**
 - *hörg* = **HURG**
 - *Urðarbrunnr* = **OOR-thar-broon**
+- *Disir* = **DEE-seer**
+- *Fylgja* = **FIL-gyah**
+- *Hamingja* = **HAH-min-gyah**
+- *Lik* = **LEEK**
+- *Ond* = **OND**
+- *Odr* = **OH-der**
+- *Hugr* = **HOO-ger**
+- *Minni* = **MIN-ee**
+- *Hamr* = **HAH-mer**
 
 ## How to practice
 

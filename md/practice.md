@@ -93,12 +93,9 @@ There is no single Heathen calendar. Many Heathens mark:
 
 Names, dates, and customs differ by group. You do not have to observe every holiday. Pick two or three and learn them well.
 
-## A thirty-day start
+## A staged start
 
-- **Days 1–7:** Set up a small shrine. Offer water once.
-- **Days 8–14:** Read Völuspá in Bellows. Write five bullet points about the story.
-- **Days 15–21:** Add an ancestor photo or name. Offer grain or salt. Read Hávamál 1–20.
-- **Days 22–30:** Keep one weekly offering. Add a short prayer of thanks. Read Hávamál 21–80.
+Use the [Eight-Week Reading Plan](reading-plan.html) for a weekly reading and practice schedule, and [Beginner Notes](beginner-notes.html) for the book's first steps. Do not wait for a perfect setup. One small offering this week is enough.
 
 ## Community
 
@@ -106,12 +103,7 @@ When you look for a group, ask what they believe about ancestry and race. Mainst
 
 ## Common mistakes
 
-- Buying lots of objects before you have a practice.
-- Treating offerings as payments for wishes.
-- Making promises or oaths you cannot keep.
-- Leaving food to rot on the shrine.
-- Reading every poem as a literal rule.
-- Letting a group pressure you into oaths or money.
+See [Common pitfalls](beginner-notes.html#common-pitfalls) in the beginner notes.
 
 Next: [Translations](translations.html) · [Glossary](glossary.html)
 

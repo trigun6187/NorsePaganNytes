@@ -169,3 +169,49 @@ Return to [Start Here](index.html) or [Heathenry Basics](heathenry.html).
 **Muspelheim**: The fire realm in the south, ruled by Surtr.
 
 **Helheim**: The realm of Hel, the dead, and the grave.
+
+## Soul, luck, and modern terms
+
+**Latent Christianity**: Christian cultural assumptions carried by people raised in a Christian society, even after they leave the religion. It can shape ideas about gods, the soul, the afterlife, and holy books.
+
+**Folkism**: A racist ideology that ties ancestry or DNA to spiritual access. Inclusive Heathenry rejects it.
+
+**Polytheism**: Belief in many distinct gods. Heathenry is normally polytheistic.
+
+**Superstitio**: The Latin word behind "superstition." In the book it means fear-driven religion that makes a person anxious and dependent.
+
+**Lik**: The body in the multipart soul. The foundation of the self.
+
+**Ond**: The breath or force of life. In the creation story it is Odin's gift.
+
+**Odr**: The mind or intellectual self. In the creation story it is Hoenir's gift.
+
+**Hugr**: The personality, emotion, desire, and courage. It is the heart-side of the mind, and Huginn is named for it.
+
+**Minni**: Memory and memorial. It is the self as remembered by yourself and by others, and Muninn is named for it.
+
+**Hamr**: Form, skin, and warmth. It is the shape the self takes, and shapeshifting is a change of hamr.
+
+**Disir**: Feminine guardian spirits. They may be ancestors or goddesses, and the Disablot honored them.
+
+**Fylgja**: An animal guardian spirit that follows a person or family. It is both part of the self and a separate presence.
+
+**Hamingja**: A spirit of luck attached to a person or family. It can appear as a tall woman and can pass down a family line.
+
+**Eir**: A healing goddess, called the greatest of physicians. She may also be a Valkyrie of mercy.
+
+**Ran**: A sea goddess who claims those lost at sea. Her hall is one of the afterlives.
+
+**Ægir**: A sea god and host of the gods. His hall is where Loki quarrels with the gods in Lokasenna.
+
+**Nerthus**: An earth goddess named by Tacitus. Her worship involved a procession and a period of peace.
+
+**Nott**: Night. She is also called a dream goddess in one poem.
+
+**Dag**: Day. He is the son of Nott.
+
+**Sigyn**: Loki's wife. She stays with him during his binding.
+
+**Vali**: A god of vengeance who avenges Baldr. He survives Ragnarök.
+
+**Vidar**: A god of vengeance who avenges Odin. He survives Ragnarök.
